@@ -197,6 +197,9 @@ export default function Home() {
             <h1>Location</h1>
             <div className="map-container">
               <p className="address">
+                --Location On Google Maps--
+                <br/>
+                <br/>
                 📍 Abc Bakers<br />
                 Main Road, Near City Mall<br />
                 Your City – 123456
