@@ -196,7 +196,7 @@ export default function Home() {
           <div className="location">
             <h1>Location</h1>
             <div className="map-container">
-              
+              <p className="address">
                 📍 Abc Bakers<br />
                 Main Road, Near City Mall<br />
                 Your City – 123456
